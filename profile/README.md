@@ -2,6 +2,8 @@ Essential costs $12.95 a month on annual billing ($155.40 a year). Premium costs
 
 There's also a third plan the comparison usually skips. Plus, at $29.95 a month billed annually, is where the intraday features actually start, and plenty of people searching Essential vs Premium should land there instead.
 
+<img width="2724" height="1163" alt="image" src="https://github.com/user-attachments/assets/c0dea7aa-fb8f-4e9c-ba53-accc93528c63" />
+
 > **Quick pick:** Most traders should start with **Essential at $12.95/mo billed annually**. Choose **Premium at $59.95/mo** only if you backtest strategies on full history or depend on alerts that never expire. 👉 [Check all current TradingView plan prices](https://www.tradingview.com/pricing/?share_your_love=robertsonruby30)
 
 ## All five plans and current prices
